@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Title" xml:space="preserve">
+    <value>Geometry</value>
+  </data>
+  <data name="RestoreExample" xml:space="preserve">
+    <value>Restore example</value>
+  </data>
+  <data name="RestoreExampleHint" xml:space="preserve">
+    <value>Replace all shapes with the original example</value>
+  </data>
+  <data name="Canvas" xml:space="preserve">
+    <value>Canvas</value>
+  </data>
+  <data name="Figures" xml:space="preserve">
+    <value>Shapes</value>
+  </data>
+  <data name="SelectionHint" xml:space="preserve">
+    <value>Select a shape on the canvas or add one using the toolbar above.</value>
+  </data>
+  <data name="PropertiesHeading" xml:space="preserve">
+    <value>Properties</value>
+  </data>
+  <data name="DeleteFigure" xml:space="preserve">
+    <value>Delete shape</value>
+  </data>
+  <data name="DeleteHint" xml:space="preserve">
+    <value>Delete shape (Delete)</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Height</value>
+  </data>
+  <data name="FillColor" xml:space="preserve">
+    <value>Fill color</value>
+  </data>
+  <data name="Area" xml:space="preserve">
+    <value>Area</value>
+  </data>
+  <data name="Perimeter" xml:space="preserve">
+    <value>Perimeter</value>
+  </data>
+  <data name="DimensionsFormat" xml:space="preserve">
+    <value>{0} × {1}</value>
+  </data>
+  <data name="MeasurementFormat" xml:space="preserve">
+    <value>{0:N1}</value>
+  </data>
+  <data name="Circle" xml:space="preserve">
+    <value>Circle</value>
+  </data>
+  <data name="Square" xml:space="preserve">
+    <value>Square</value>
+  </data>
+  <data name="Triangle" xml:space="preserve">
+    <value>Triangle</value>
+  </data>
+  <data name="Rectangle" xml:space="preserve">
+    <value>Rectangle</value>
+  </data>
+  <data name="AddCircle" xml:space="preserve">
+    <value>Add a circle</value>
+  </data>
+  <data name="AddSquare" xml:space="preserve">
+    <value>Add a square</value>
+  </data>
+  <data name="AddTriangle" xml:space="preserve">
+    <value>Add a triangle</value>
+  </data>
+  <data name="AddRectangle" xml:space="preserve">
+    <value>Add a rectangle</value>
+  </data>
+  <data name="Radius" xml:space="preserve">
+    <value>Radius</value>
+  </data>
+  <data name="Side" xml:space="preserve">
+    <value>Side</value>
+  </data>
+  <data name="BaseLength" xml:space="preserve">
+    <value>Base</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>Width</value>
+  </data>
+  <data name="Violet" xml:space="preserve">
+    <value>Violet</value>
+  </data>
+  <data name="Blue" xml:space="preserve">
+    <value>Blue</value>
+  </data>
+  <data name="Mint" xml:space="preserve">
+    <value>Turquoise</value>
+  </data>
+  <data name="Orange" xml:space="preserve">
+    <value>Orange</value>
+  </data>
+  <data name="Rose" xml:space="preserve">
+    <value>Pink</value>
+  </data>
+  <data name="Graphite" xml:space="preserve">
+    <value>Graphite</value>
+  </data>
+</root>

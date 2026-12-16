@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Title" xml:space="preserve">
+    <value>Геометрия</value>
+  </data>
+  <data name="RestoreExample" xml:space="preserve">
+    <value>Вернуть пример</value>
+  </data>
+  <data name="RestoreExampleHint" xml:space="preserve">
+    <value>Заменить все фигуры исходным примером</value>
+  </data>
+  <data name="Canvas" xml:space="preserve">
+    <value>Холст</value>
+  </data>
+  <data name="Figures" xml:space="preserve">
+    <value>Фигуры</value>
+  </data>
+  <data name="SelectionHint" xml:space="preserve">
+    <value>Выберите фигуру на холсте или добавьте новую с помощью панели сверху.</value>
+  </data>
+  <data name="PropertiesHeading" xml:space="preserve">
+    <value>Параметры</value>
+  </data>
+  <data name="DeleteFigure" xml:space="preserve">
+    <value>Удалить фигуру</value>
+  </data>
+  <data name="DeleteHint" xml:space="preserve">
+    <value>Удалить фигуру (Delete)</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Высота</value>
+  </data>
+  <data name="FillColor" xml:space="preserve">
+    <value>Цвет заливки</value>
+  </data>
+  <data name="Area" xml:space="preserve">
+    <value>Площадь</value>
+  </data>
+  <data name="Perimeter" xml:space="preserve">
+    <value>Периметр</value>
+  </data>
+  <data name="DimensionsFormat" xml:space="preserve">
+    <value>{0} × {1}</value>
+  </data>
+  <data name="MeasurementFormat" xml:space="preserve">
+    <value>{0:N1}</value>
+  </data>
+  <data name="Circle" xml:space="preserve">
+    <value>Круг</value>
+  </data>
+  <data name="Square" xml:space="preserve">
+    <value>Квадрат</value>
+  </data>
+  <data name="Triangle" xml:space="preserve">
+    <value>Треугольник</value>
+  </data>
+  <data name="Rectangle" xml:space="preserve">
+    <value>Прямоугольник</value>
+  </data>
+  <data name="AddCircle" xml:space="preserve">
+    <value>Добавить круг</value>
+  </data>
+  <data name="AddSquare" xml:space="preserve">
+    <value>Добавить квадрат</value>
+  </data>
+  <data name="AddTriangle" xml:space="preserve">
+    <value>Добавить треугольник</value>
+  </data>
+  <data name="AddRectangle" xml:space="preserve">
+    <value>Добавить прямоугольник</value>
+  </data>
+  <data name="Radius" xml:space="preserve">
+    <value>Радиус</value>
+  </data>
+  <data name="Side" xml:space="preserve">
+    <value>Сторона</value>
+  </data>
+  <data name="BaseLength" xml:space="preserve">
+    <value>Основание</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>Ширина</value>
+  </data>
+  <data name="Violet" xml:space="preserve">
+    <value>Фиолетовый</value>
+  </data>
+  <data name="Blue" xml:space="preserve">
+    <value>Голубой</value>
+  </data>
+  <data name="Mint" xml:space="preserve">
+    <value>Бирюзовый</value>
+  </data>
+  <data name="Orange" xml:space="preserve">
+    <value>Оранжевый</value>
+  </data>
+  <data name="Rose" xml:space="preserve">
+    <value>Розовый</value>
+  </data>
+  <data name="Graphite" xml:space="preserve">
+    <value>Графитовый</value>
+  </data>
+</root>

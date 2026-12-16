@@ -1,0 +1,15 @@
+<Project>
+  <ItemGroup>
+    <EmbeddedResource Update="Properties/Resources.resx">
+      <StronglyTypedLanguage>C#</StronglyTypedLanguage>
+      <StronglyTypedNamespace>$(RootNamespace).Properties</StronglyTypedNamespace>
+      <StronglyTypedClassName>Resources</StronglyTypedClassName>
+      <StronglyTypedFileName>$(IntermediateOutputPath)Resources.Designer.cs</StronglyTypedFileName>
+      <PublicClass>true</PublicClass>
+    </EmbeddedResource>
+  </ItemGroup>
+  <!-- Visual Studio запускает Compile отдельно от полной сборки проекта. -->
+  <Target Name="PrepareDesignerResources" BeforeTargets="CoreCompile"
+          Condition="'$(DesignTimeBuild)' == 'true' and Exists('Properties/Resources.resx')"
+          DependsOnTargets="PrepareResources" />
+</Project>

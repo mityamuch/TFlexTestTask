@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="FigureProject.Application/FigureProject.Application.csproj" />
+  <Project Path="FigureProject.DAL/FigureProject.DAL.csproj" />
+  <Project Path="FigureProject.Infrastructure/FigureProject.Infrastructure.csproj" />
+  <Project Path="FigureProject.Tests/FigureProject.Tests.csproj" />
+  <Project Path="FigureProject/FigureProject.csproj" />
+</Solution>
